@@ -36,9 +36,6 @@
             CreateDir("lpt7");
             CreateDir("lpt8");
             CreateDir("lpt9");
-
-            Console.WriteLine("Done. Press any key to exit.");
-            Console.ReadKey();
         }
     }
 }
